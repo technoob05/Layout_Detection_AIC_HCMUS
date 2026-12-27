@@ -27,7 +27,7 @@ export function SlidesPanel({ slideCollection, isLoading, onGenerate }: SlidesPa
   // Initialize Google Generative AI client
   useEffect(() => {
     // Default API key used for development - in production this would be in a secure environment variable
-    const apiKey = import.meta.env?.VITE_GEMINI_API_KEY || 'AIzaSyCwg1omBoK9kSWwmjJ3BWFb0CO7oEAAJVU';
+    const apiKey = import.meta.env?.VITE_GEMINI_API_KEY || '';
     
     if (apiKey) {
       genAiRef.current = new GoogleGenAI({ apiKey });

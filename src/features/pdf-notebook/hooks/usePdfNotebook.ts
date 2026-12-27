@@ -390,7 +390,7 @@ export function usePdfNotebook(pdfContent: string, pdfTitle: string) {
       }
       
       // Generate actual images using Gemini API with chat model
-      const apiKey = 'AIzaSyCwg1omBoK9kSWwmjJ3BWFb0CO7oEAAJVU';
+      const apiKey = import.meta.env?.VITE_GEMINI_API_KEY || '';
       const genAI = new GoogleGenAI({ apiKey });
       
       // Initialize the chat model that supports image generation
